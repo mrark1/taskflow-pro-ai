@@ -156,25 +156,25 @@ Implemented using
 
 ## Dashboard
 
-> Add screenshot here
+![alt text](image.png)
 
 ---
 
 ## Analytics
 
-> Add screenshot here
+![alt text](image-1.png)
 
 ---
 
 ## Calendar
 
-> Add screenshot here
+![alt text](image-2.png)
 
 ---
 
 ## Mobile View
 
-> Add screenshot here
+![alt text](image-3.png)
 
 ---
 
